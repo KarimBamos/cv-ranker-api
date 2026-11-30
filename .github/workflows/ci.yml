@@ -27,7 +27,8 @@ jobs:
 
       - name: Run API test suite
         env:
-          ADMIN_SECRET_CODE: "CI_TEST_ADMIN_CODE"
+          ADMIN_SECRET_CODE: "ADMIN2026"
+          PYTHONPATH: "."
         run: pytest -v
 
       - name: Verify Docker image build
