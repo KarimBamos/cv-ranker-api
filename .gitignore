@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/applications/
+data/archived_applications/
+data/.locks/
+data/projects.json
+data/job_profiles.json
+logs/
